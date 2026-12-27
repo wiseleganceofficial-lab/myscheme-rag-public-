@@ -1,0 +1,31 @@
+id,type,question,age,state,expected_scheme,draft_answer_to_verify
+1,answerable,I don't have a bank account. Is there a scheme to open one with zero balance?,,,Pradhan Mantri Jan-Dhan Yojana (PMJDY),"PMJDY: basic savings account, no minimum balance"
+2,answerable,How much accident insurance comes with a Jan Dhan RuPay card?,,,Pradhan Mantri Jan-Dhan Yojana (PMJDY),Rs 1 lakh; Rs 2 lakh for accounts opened after 28.8.2018
+3,answerable,What overdraft limit is available under PMJDY?,,,Pradhan Mantri Jan-Dhan Yojana (PMJDY),"Up to Rs 10,000 for eligible account holders"
+4,answerable,I live in a kutcha house in a village. Is there help to build a pucca house?,,,Pradhan Mantri Awaas Yojana - Gramin (PMAY-G),PMAY-G
+5,answerable,How much money does PMAY-Gramin give per house in hilly areas?,,,Pradhan Mantri Awaas Yojana - Gramin (PMAY-G),"Rs 1,30,000"
+6,answerable,Can a family with a government employee get a rural house under PMAY-G?,,,Pradhan Mantri Awaas Yojana - Gramin (PMAY-G),"No, excluded"
+7,answerable,I live in a city and my family has no pucca house. Which housing scheme may help?,,,Pradhan Mantri Awas Yojana - Urban (PMAY-U),PMAY-U
+8,answerable,How much central assistance is given under Beneficiary Led Construction in PMAY Urban?,,,Pradhan Mantri Awas Yojana - Urban (PMAY-U),Rs 1.5 lakh
+9,answerable,I sell vegetables on the street. Can I get a small loan?,,,PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi),PM SVANidhi: Rs 15k / 25k / 50k loans
+10,answerable,What are the loan amounts under PM SVANidhi?,,,PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi),"Rs 15,000, Rs 25,000, Rs 50,000"
+11,answerable,Can I apply for PM SVANidhi through a Common Service Centre?,,,PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi),Yes
+12,answerable,"I am a carpenter, age 30. Are there schemes for traditional artisans?",30,,PM Vishwakarma,PM Vishwakarma
+13,answerable,How much is the toolkit incentive under PM Vishwakarma?,,,PM Vishwakarma,"Rs 15,000 grant"
+14,answerable,What stipend is paid during PM Vishwakarma training?,,,PM Vishwakarma,Rs 500 per day
+15,answerable,I am a 25 year old woman from a poor family with no LPG connection. Any scheme?,25,,Pradhan Mantri Ujjwala Yojana 2.0 (PMUY),PMUY
+16,answerable,What documents are needed for an Ujjwala LPG connection?,,,Pradhan Mantri Ujjwala Yojana 2.0 (PMUY),"KYC form, Aadhaar, ration card, bank details, deprivation declaration, etc."
+17,answerable,How much pension does PM-SYM give after 60?,,,Pradhan Mantri Shram Yogi Maan-Dhan Yojana (PM-SYM),Rs 3000 per month
+18,answerable,"I am a 28 year old construction worker earning Rs 10,000 a month. Is there a pension scheme?",28,,Pradhan Mantri Shram Yogi Maan-Dhan Yojana (PM-SYM),PM-SYM
+19,answerable,Who cannot join PM Shram Yogi Maandhan?,,,Pradhan Mantri Shram Yogi Maan-Dhan Yojana (PM-SYM),"Members of EPFO, ESIC or govt-funded NPS"
+20,answerable,How do I register on e-Shram as a platform worker?,,,e-Shram (National Database of Unorganised Workers),Separate platform worker registration on register.eshram.gov.in
+21,unclear,I need money.,,,,Should ask/hedge or list possible schemes; must not claim eligibility
+22,unclear,Which scheme is best for me?,,,,Should not guess; no profile given
+23,unclear,Tell me about the housing one.,,,Pradhan Mantri Awaas Yojana - Gramin (PMAY-G);Pradhan Mantri Awas Yojana - Urban (PMAY-U),Ambiguous between PMAY-G and PMAY-U
+24,unclear,I am 50. What can I get?,50,,,Vague; must not list PM-SYM (age 18-40)
+25,unclear,loan,,,,One word; may list SVANidhi/Vishwakarma
+26,no_answer,What is the next PM-KISAN instalment date?,,,,I don't know (PM-KISAN not in data)
+27,no_answer,What is the interest rate on Sukanya Samriddhi?,,,,I don't know (not in data)
+28,no_answer,Which hospitals accept Ayushman Bharat cards in Pune?,,Maharashtra,,I don't know (not in data)
+29,no_answer,How do I renew my passport?,,,,I don't know (not a scheme)
+30,no_answer,What documents are needed for PMAY-Gramin?,,,,I don't know (documents not in data)
