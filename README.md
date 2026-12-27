@@ -1,5 +1,10 @@
 # Scheme Finder
 
+**🔗 Live demo: [czb5kqpvk232zpebaava7w.streamlit.app](https://czb5kqpvk232zpebaava7w.streamlit.app/)**
+
+> If the page shows "This app has gone to sleep", click the button to wake it. Free Streamlit
+> apps sleep after a period with no visits and take about 30 seconds to start again.
+
 A retrieval-augmented (RAG) web app that helps people in India find central government
 schemes they **may** qualify for. It answers only from official scheme documents, cites the
 source for every scheme it lists, and says "I don't know" when the documents don't cover the
